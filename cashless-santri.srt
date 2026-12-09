@@ -1,0 +1,219 @@
+1
+00:00:07,600 --> 00:00:10,330
+Kehilangan uang, lupa menyimpan uang,
+
+2
+00:00:10,640 --> 00:00:13,170
+hingga kehabisan uang jajan sebelum waktunya,
+
+3
+00:00:13,460 --> 00:00:16,990
+merupakan permasalahan yang sering dihadapi santri di pesantren.
+
+4
+00:00:17,290 --> 00:00:19,740
+Fahri: Aduuuh, uang jajanku hilang lagi.
+
+5
+00:00:20,130 --> 00:00:22,600
+Fahri: Kemarin jatuh, sekarang entah ke mana.
+
+6
+00:00:23,010 --> 00:00:25,020
+Fahri: Padahal perut sudah konser dari tadi.
+
+7
+00:00:25,270 --> 00:00:27,760
+Pak Karim: Belum lagi kalau uang kembaliannya tidak ada.
+
+8
+00:00:28,130 --> 00:00:30,520
+Pak Karim: Antrean kantin bisa semakin panjang.
+
+9
+00:00:31,070 --> 00:00:32,780
+Ibu: Ibu juga sering khawatir.
+
+10
+00:00:33,290 --> 00:00:35,100
+Ibu: Baru beberapa hari kirim uang,
+
+11
+00:00:35,210 --> 00:00:36,440
+Ibu: kok sudah habis.
+
+12
+00:00:36,790 --> 00:00:38,540
+Ibu: Dipakai belanja apa saja ya?
+
+13
+00:00:39,090 --> 00:00:41,980
+Ustaz Hasan: Nah, untuk mengatasi berbagai permasalahan tersebut,
+
+14
+00:00:42,210 --> 00:00:45,500
+Ustaz Hasan: kini Pondok Pesantren Nurul Huda Sentono Kembar menghadirkan
+
+15
+00:00:45,490 --> 00:00:48,520
+Ustaz Hasan: inovasi baru, yaitu cashless santri.
+
+16
+00:00:48,720 --> 00:00:52,330
+Fahri: Cashless santri? Berarti sekarang saya harus punya HP,
+
+17
+00:00:52,260 --> 00:00:52,690
+Fahri: Ustadz?
+
+18
+00:00:52,890 --> 00:00:55,700
+Ustaz Hasan: Tidak perlu. Kamu cukup membawa kartu santri.
+
+19
+00:00:55,970 --> 00:00:56,940
+Ustaz Hasan: Dengan kartu ini,
+
+20
+00:00:57,050 --> 00:00:59,800
+Ustaz Hasan: kamu bisa berbelanja di kantin tanpa membawa uang
+
+21
+00:00:59,710 --> 00:01:00,200
+Ustaz Hasan: tunai.
+
+22
+00:01:00,850 --> 00:01:03,160
+Fahri: Pak Karim, saya mau beli roti dan susu.
+
+23
+00:01:03,410 --> 00:01:04,840
+Fahri: Bayarnya pakai kartu santri.
+
+24
+00:01:04,990 --> 00:01:07,660
+Pak Karim: Siap! Tinggal pindai QR code pada kartu.
+
+25
+00:01:07,890 --> 00:01:10,620
+Pak Karim: Saldo otomatis terpotong sesuai jumlah belanja.
+
+26
+00:01:10,850 --> 00:01:12,240
+Pak Karim: Transaksi berhasil!
+
+27
+00:01:12,490 --> 00:01:14,780
+Fahri: Wah, tidak perlu membawa uang,
+
+28
+00:01:14,990 --> 00:01:16,420
+Fahri: tidak perlu memasukkan PIN,
+
+29
+00:01:16,610 --> 00:01:18,320
+Fahri: dan tidak perlu menunggu kembalian.
+
+30
+00:01:18,530 --> 00:01:19,700
+Fahri: Praktis banget!
+
+31
+00:01:20,100 --> 00:01:22,990
+Fahri: Pak Karim, tambah sepuluh roti lagi buat persediaan
+
+32
+00:01:22,880 --> 00:01:23,590
+Fahri: sampai besok.
+
+33
+00:01:23,790 --> 00:01:26,620
+Pak Karim: Waduh, batas belanja harianmu sudah tercapai,
+
+34
+00:01:26,550 --> 00:01:27,020
+Pak Karim: Fahri.
+
+35
+00:01:27,320 --> 00:01:30,790
+Fahri: Ya ampun, Ibu jauh di rumah tapi tetap
+
+36
+00:01:30,660 --> 00:01:32,190
+Fahri: bisa mengendalikan jajanku.
+
+37
+00:01:32,840 --> 00:01:37,490
+Ibu: Alhamdulillah! Sekarang Ibu bisa mengisi saldo dari rumah
+
+38
+00:01:37,380 --> 00:01:39,670
+Ibu: melalui pembayaran online atau QRIS,
+
+39
+00:01:40,000 --> 00:01:41,490
+Ibu: melihat riwayat belanja,
+
+40
+00:01:41,740 --> 00:01:43,410
+Ibu: mengatur batas jajan harian,
+
+41
+00:01:43,600 --> 00:01:45,870
+Ibu: bahkan membayar tagihan pendidikan.
+
+42
+00:01:46,180 --> 00:01:48,690
+Ibu: Semuanya lebih praktis dan terpantau.
+
+43
+00:01:49,290 --> 00:01:51,260
+Ustaz Hasan: Itulah manfaat cashless santri.
+
+44
+00:01:51,610 --> 00:01:53,220
+Ustaz Hasan: Selain memudahkan transaksi,
+
+45
+00:01:53,390 --> 00:01:54,840
+Ustaz Hasan: santri juga belajar hemat,
+
+46
+00:01:54,970 --> 00:01:57,860
+Ustaz Hasan: disiplin, dan bertanggung jawab dalam mengelola uang.
+
+47
+00:01:58,510 --> 00:02:00,800
+Kurangi risiko kehilangan uang tunai,
+
+48
+00:02:01,130 --> 00:02:04,060
+permudah transaksi, kendalikan pengeluaran,
+
+49
+00:02:04,010 --> 00:02:06,340
+dan pantau aktivitas belanja santri.
+
+50
+00:02:06,610 --> 00:02:10,960
+Cashless Santri, inovasi transformasi digital Pondok Pesantren Nurul
+
+51
+00:02:10,870 --> 00:02:12,280
+Huda Sentono Kembar.
+
+52
+00:02:12,570 --> 00:02:13,820
+Jajan lebih praktis,
+
+53
+00:02:13,990 --> 00:02:15,560
+transaksi lebih terpantau,
+
+54
+00:02:15,770 --> 00:02:17,860
+santri nyaman, orang tua tenang,
+
+55
+00:02:17,890 --> 00:02:20,020
+dan pesantren semakin maju.
